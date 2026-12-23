@@ -1,7 +1,5 @@
 # googlePanicImages | googlePanicImage
-Use googlePanicImage to display a direct 'View' link, 'image resolution/dimensions' and 'size in byte/kb or mb" on hovered images at Google Image search.
-
-Also additional options are provided to configure and show image sizes directly on the images of the search or hide images texts.
+GooglePanicImage enhances the Google image search by providing a *direct link* as well as *image dimensions* and *image file size* information on hovered images.
 
 ## Working/non-working state of the addon/extension
 Due to changes in Google search when being logged in with a Google Account, the addon is partially broken - I am aware of that.
